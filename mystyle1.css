@@ -1,0 +1,117 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+	background-image:url("back.png");
+	background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+h1 {
+	color:#2196ff;
+}
+
+p {
+	color:white;
+	font-weight:bold;
+	font-size:1.2em;
+	max-width:750px;
+}
+
+nav {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background-color:rgba(0, 0, 0, 0.6);
+}
+
+nav h2 {
+    color:#2196ff;
+}
+
+nav ul {
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a {
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+nav a:hover {
+    color:#2196ff;
+}
+
+.num, .email, .bsn {	
+	color:white;
+	text-align:center;
+	margin:0 auto;
+}
+
+.layout {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.profile-card {
+    background-color:rgba(0, 0, 0, 0.65);
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    border:1px solid rgba(255, 255, 255, 0.2);
+}
+
+.profile-card h2 {
+    color:#2196ff;
+}
+
+.profile-card p {
+    color:white;
+	text-align:center;
+	margin:0 auto;
+}
+
+.skills {
+    margin-top:25px;
+}
+
+.skills h3 {
+    color:#2196ff;
+}
+
+.skills p {
+    background-color:rgba(33, 150, 255, 0.15);
+    padding:8px;
+    border-radius:8px;
+    margin:8px auto;
+}
+
+@media (max-width: 768px) {
+    .layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+	    nav {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+	
+	    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
